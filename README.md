@@ -1,4 +1,18 @@
+# Hi 👋, I'm Biswajit Mishra
 
+### 🚀 Aspiring Data Analyst | Python Developer | SQL Enthusiast | Power BI Developer | AI & ML Learner 🇮🇳
+
+📧 Email:your-biswajitmishra111111@gmail.com
+
+- 🔭 I'm currently working on: Sales Analytics Dashboard using Power BI & MySQL
+- 🌱 I'm currently learning: Power BI, SQL, Python, Excel, Tableau, AI & Machine Learning
+- 👨‍💻 My projects are available at: https://github.com/BiswajitMishra-01
+- 💬 Ask me about: Python, SQL, Power BI, Excel, Data Analytics, Flask, MySQL
+- 🤝 I'm looking to collaborate on: Data Analytics, AI, Python, and Open Source Projects
+- 🎯 Career Goal: Become a Data Analyst at a Fortune 500 Company
+- 📫 Reach me at: your-biswajitmishra111111@gmail.com
+- 😄 Pronouns: He/Him
+- ⚡ Fun Fact: I enjoy solving real-world problems using data and technology.
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/mishra.22_) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/biswajit-mishra-405996376/?skipRedirect=true) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:biswajitmishra111111@gmail.com) 
 
@@ -11,6 +25,14 @@
 
 ## 🏆 GitHub Trophies
 ![](https://github-profile-trophy.vercel.app/?username=BiswajitMishra-01&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+
+# 🐍 
+
+<div align="center">
+
+  <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
+
+</div>
 
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
